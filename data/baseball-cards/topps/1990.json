@@ -1,0 +1,58 @@
+{
+  "id": "baseball-cards.topps.1990",
+  "label": "1990 Topps Baseball",
+  "type": "baseball-cards",
+  "description": "Tiny sample second dataset to show how multiple brand/year JSON files appear under Baseball Cards.",
+  "path": {
+    "collection": "Baseball Cards",
+    "brand": "Topps",
+    "year": "1990"
+  },
+  "fields": [
+    { "key": "number", "label": "#" },
+    { "key": "name", "label": "Card" },
+    { "key": "variation", "label": "Variation" },
+    { "key": "team", "label": "Team" },
+    { "key": "position", "label": "Pos." }
+  ],
+  "filters": [
+    { "key": "team", "label": "Team" },
+    { "key": "variation", "label": "Variation" },
+    { "key": "position", "label": "Position" }
+  ],
+  "items": [
+    {
+      "id": "1990-topps-001-base",
+      "number": "1",
+      "name": "Nolan Ryan",
+      "variation": "Base",
+      "team": "Texas Rangers",
+      "position": "P",
+      "keywords": ["nolan ryan", "rangers", "topps", "1990", "baseball"],
+      "image": "",
+      "notes": "Sample item."
+    },
+    {
+      "id": "1990-topps-336-base",
+      "number": "336",
+      "name": "Ken Griffey Jr.",
+      "variation": "Base",
+      "team": "Seattle Mariners",
+      "position": "OF",
+      "keywords": ["ken griffey jr", "griffey", "mariners", "topps", "1990", "baseball"],
+      "image": "",
+      "notes": "Sample item."
+    },
+    {
+      "id": "1990-topps-414-error",
+      "number": "414",
+      "name": "Frank Thomas",
+      "variation": "Name on front",
+      "team": "Chicago White Sox",
+      "position": "1B",
+      "keywords": ["frank thomas", "white sox", "topps", "1990", "rookie", "variation"],
+      "image": "",
+      "notes": "Sample variation placeholder."
+    }
+  ]
+}

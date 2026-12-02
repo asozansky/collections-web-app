@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CollectorBase</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#items">Skip to collection items</a>
+
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Collections Web App</p>
+      <h1>CollectorBase</h1>
+      <p class="lede">A lightweight JSON-powered checklist for Baseball Cards and any other collection you want to bolt on later.</p>
+    </div>
+
+    <div class="header-actions" aria-label="Data actions">
+      <button class="button ghost" id="exportStateBtn" type="button">Export Owned Data</button>
+      <label class="button ghost file-button" for="importStateInput">Import Owned Data</label>
+      <input id="importStateInput" class="visually-hidden" type="file" accept="application/json,.json" />
+      <button class="button danger" id="resetStateBtn" type="button">Reset</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="sidebar" aria-label="Collection controls">
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Dataset</h2>
+          <span id="datasetCount" class="pill">0</span>
+        </div>
+        <label class="field-label" for="datasetSelect">Choose collection</label>
+        <select id="datasetSelect" class="select"></select>
+        <div id="datasetMeta" class="dataset-meta"></div>
+        <p id="loadNotice" class="notice hidden" role="status"></p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Add datasets</h2>
+        </div>
+        <p class="helper-text">Drop in one or more JSON files for new brands/years, like <code>topps/1991.json</code> or <code>donruss/1989.json</code>.</p>
+        <label class="button ghost file-button full-width" for="importDatasetInput">Load Dataset JSON</label>
+        <input id="importDatasetInput" class="visually-hidden" type="file" accept="application/json,.json" multiple />
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Filters</h2>
+          <button class="link-button" id="clearFiltersBtn" type="button">Clear</button>
+        </div>
+
+        <label class="field-label" for="searchInput">Keyword search</label>
+        <input id="searchInput" class="input" type="search" placeholder="griffey topps tiffany..." autocomplete="off" />
+
+        <label class="field-label" for="statusFilter">Collection status</label>
+        <select id="statusFilter" class="select">
+          <option value="all">All statuses</option>
+          <option value="missing">Missing</option>
+          <option value="owned">Owned</option>
+          <option value="wishlist">Wishlist</option>
+          <option value="for-sale">For sale</option>
+          <option value="traded">Traded</option>
+        </select>
+
+        <div id="dynamicFilters" class="dynamic-filters"></div>
+      </section>
+
+      <section class="panel stats-panel" aria-labelledby="statsHeading">
+        <div class="panel-heading">
+          <h2 id="statsHeading">Stats</h2>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </section>
+    </aside>
+
+    <section class="content">
+      <nav class="breadcrumbs" id="breadcrumbs" aria-label="Current collection path"></nav>
+
+      <section class="toolbar" aria-label="View controls">
+        <div>
+          <h2 id="collectionTitle">Collection</h2>
+          <p id="collectionDescription" class="muted"></p>
+        </div>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button class="button small active" id="tableViewBtn" type="button">Table</button>
+          <button class="button small" id="cardViewBtn" type="button">Cards</button>
+        </div>
+      </section>
+
+      <section class="results-summary" aria-live="polite">
+        <strong id="resultCount">0</strong> matching items
+      </section>
+
+      <section id="items" class="items-wrap" aria-label="Collection items">
+        <div id="emptyState" class="empty-state hidden">
+          <h3>No matches</h3>
+          <p>Try clearing filters or using fewer keywords.</p>
+        </div>
+
+        <div id="tableView" class="table-wrap">
+          <table class="items-table">
+            <thead id="itemsTableHead"></thead>
+            <tbody id="itemsTableBody"></tbody>
+          </table>
+        </div>
+
+        <div id="cardView" class="cards-grid hidden"></div>
+      </section>
+    </section>
+  </main>
+
+  <template id="stateControlsTemplate">
+    <div class="state-controls">
+      <label>
+        <span>Status</span>
+        <select class="status-select">
+          <option value="missing">Missing</option>
+          <option value="owned">Owned</option>
+          <option value="wishlist">Wishlist</option>
+          <option value="for-sale">For sale</option>
+          <option value="traded">Traded</option>
+        </select>
+      </label>
+      <label>
+        <span>Qty</span>
+        <input class="quantity-input" type="number" min="0" step="1" inputmode="numeric" />
+      </label>
+      <label>
+        <span>Condition</span>
+        <input class="condition-input" type="text" placeholder="NM, CIB, VF..." />
+      </label>
+      <label class="notes-label">
+        <span>Notes</span>
+        <input class="notes-input" type="text" placeholder="Personal notes..." />
+      </label>
+    </div>
+  </template>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

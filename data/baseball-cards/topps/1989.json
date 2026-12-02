@@ -1,0 +1,135 @@
+{
+  "id": "baseball-cards.topps.1989",
+  "label": "1989 Topps Baseball",
+  "type": "baseball-cards",
+  "description": "Sample Baseball Cards dataset. Add more brand/year JSON files under data/baseball-cards/{brand}/{year}.json and register them in data/collections.json.",
+  "path": {
+    "collection": "Baseball Cards",
+    "brand": "Topps",
+    "year": "1989"
+  },
+  "fields": [
+    { "key": "number", "label": "#" },
+    { "key": "name", "label": "Card" },
+    { "key": "variation", "label": "Variation" },
+    { "key": "team", "label": "Team" },
+    { "key": "position", "label": "Pos." }
+  ],
+  "filters": [
+    { "key": "team", "label": "Team" },
+    { "key": "variation", "label": "Variation" },
+    { "key": "position", "label": "Position" }
+  ],
+  "items": [
+    {
+      "id": "1989-topps-001-base",
+      "number": "1",
+      "name": "George Bell",
+      "variation": "Base",
+      "team": "Toronto Blue Jays",
+      "position": "OF",
+      "keywords": ["george bell", "blue jays", "topps", "1989", "baseball", "base card"],
+      "image": "",
+      "notes": "Sample item."
+    },
+    {
+      "id": "1989-topps-001-tiffany",
+      "number": "1",
+      "name": "George Bell",
+      "variation": "Tiffany",
+      "team": "Toronto Blue Jays",
+      "position": "OF",
+      "keywords": ["george bell", "blue jays", "topps", "1989", "baseball", "tiffany", "parallel"],
+      "image": "",
+      "notes": "Sample variation item."
+    },
+    {
+      "id": "1989-topps-200-base",
+      "number": "200",
+      "name": "Wade Boggs",
+      "variation": "Base",
+      "team": "Boston Red Sox",
+      "position": "3B",
+      "keywords": ["wade boggs", "red sox", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-220-base",
+      "number": "220",
+      "name": "Roger Clemens",
+      "variation": "Base",
+      "team": "Boston Red Sox",
+      "position": "P",
+      "keywords": ["roger clemens", "red sox", "pitcher", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-250-base",
+      "number": "250",
+      "name": "Cal Ripken Jr.",
+      "variation": "Base",
+      "team": "Baltimore Orioles",
+      "position": "SS",
+      "keywords": ["cal ripken", "ripken jr", "orioles", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-343-base",
+      "number": "343",
+      "name": "Gary Sheffield",
+      "variation": "Future Stars",
+      "team": "Milwaukee Brewers",
+      "position": "SS",
+      "keywords": ["gary sheffield", "future stars", "brewers", "rookie", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-380-base",
+      "number": "380",
+      "name": "Don Mattingly",
+      "variation": "Base",
+      "team": "New York Yankees",
+      "position": "1B",
+      "keywords": ["don mattingly", "yankees", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-382-base",
+      "number": "382",
+      "name": "John Smoltz",
+      "variation": "Base",
+      "team": "Atlanta Braves",
+      "position": "P",
+      "keywords": ["john smoltz", "braves", "rookie", "pitcher", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-647-base",
+      "number": "647",
+      "name": "Randy Johnson",
+      "variation": "Base",
+      "team": "Montreal Expos",
+      "position": "P",
+      "keywords": ["randy johnson", "expos", "rookie", "pitcher", "topps", "1989", "baseball"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "1989-topps-647-tiffany",
+      "number": "647",
+      "name": "Randy Johnson",
+      "variation": "Tiffany",
+      "team": "Montreal Expos",
+      "position": "P",
+      "keywords": ["randy johnson", "expos", "rookie", "pitcher", "topps", "1989", "baseball", "tiffany", "parallel"],
+      "image": "",
+      "notes": ""
+    }
+  ]
+}

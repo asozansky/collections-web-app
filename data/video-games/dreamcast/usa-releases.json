@@ -1,0 +1,81 @@
+{
+  "id": "video-games.dreamcast.usa-releases",
+  "label": "Sega Dreamcast USA Releases",
+  "type": "video-games",
+  "description": "Demo video game dataset showing that the same app works for non-card collections too.",
+  "path": {
+    "collection": "Video Games",
+    "platform": "Sega Dreamcast",
+    "region": "USA Releases"
+  },
+  "fields": [
+    { "key": "name", "label": "Game" },
+    { "key": "publisher", "label": "Publisher" },
+    { "key": "year", "label": "Year" },
+    { "key": "genre", "label": "Genre" },
+    { "key": "variant", "label": "Variant" }
+  ],
+  "filters": [
+    { "key": "publisher", "label": "Publisher" },
+    { "key": "year", "label": "Year" },
+    { "key": "genre", "label": "Genre" },
+    { "key": "variant", "label": "Variant" }
+  ],
+  "items": [
+    {
+      "id": "dreamcast-usa-sonic-adventure-cib",
+      "name": "Sonic Adventure",
+      "publisher": "Sega",
+      "year": "1999",
+      "genre": "Platformer",
+      "variant": "CIB",
+      "keywords": ["dreamcast", "sega", "sonic", "complete in box", "cib", "usa"],
+      "image": "",
+      "notes": "Sample item."
+    },
+    {
+      "id": "dreamcast-usa-crazy-taxi-cib",
+      "name": "Crazy Taxi",
+      "publisher": "Sega",
+      "year": "2000",
+      "genre": "Arcade Driving",
+      "variant": "CIB",
+      "keywords": ["dreamcast", "sega", "crazy taxi", "complete in box", "cib", "usa"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "dreamcast-usa-shenmue-cib",
+      "name": "Shenmue",
+      "publisher": "Sega",
+      "year": "2000",
+      "genre": "Adventure",
+      "variant": "CIB",
+      "keywords": ["dreamcast", "sega", "shenmue", "complete in box", "cib", "usa"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "dreamcast-usa-nfl-2k-cib",
+      "name": "NFL 2K",
+      "publisher": "Sega Sports",
+      "year": "1999",
+      "genre": "Sports",
+      "variant": "CIB",
+      "keywords": ["dreamcast", "sega sports", "nfl 2k", "football", "complete in box", "cib", "usa"],
+      "image": "",
+      "notes": ""
+    },
+    {
+      "id": "dreamcast-usa-soulcalibur-cib",
+      "name": "Soulcalibur",
+      "publisher": "Namco",
+      "year": "1999",
+      "genre": "Fighting",
+      "variant": "CIB",
+      "keywords": ["dreamcast", "namco", "soulcalibur", "fighting", "complete in box", "cib", "usa"],
+      "image": "",
+      "notes": ""
+    }
+  ]
+}
